@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Checkout Process</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>muhsin katalon</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>muhsin katalon</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7347f34c-0cfb-4421-b37b-a0a7fd75adc5</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7347f34c-0cfb-4421-b37b-a0a7fd75adc5</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>48c5b9d4-3e74-4ab6-9c20-6e33d242d11d</testCaseGuid>
+</TestCaseEntity>

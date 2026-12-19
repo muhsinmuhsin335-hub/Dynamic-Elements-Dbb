@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Sorting Dropdown</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>muhsin katalon</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>muhsin katalon</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7347f34c-0cfb-4421-b37b-a0a7fd75adc5</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7347f34c-0cfb-4421-b37b-a0a7fd75adc5</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>419c314a-68ba-4662-b8d3-e50a16f510c3</testCaseGuid>
+</TestCaseEntity>
